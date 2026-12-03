@@ -1,6 +1,6 @@
-# GPT Android Bridge
+# ChatBridge (Chabi)
 
-Experimental Android 12+ assistant, version **0.2.0**, on Kotlin. It is not an official ChatGPT client, does not inherit the native app's conversations, and has no root requirement.
+Experimental Kotlin assistant for Android 12 and later. The source on `main` builds version **0.2.0** (`versionCode` **2**). It is not an official ChatGPT client, does not inherit the native app's conversations, and has no root requirement.
 
 ## Available source implementations
 
@@ -37,3 +37,5 @@ Vosk models and license: https://alphacephei.com/vosk/models.html
 Vosk Maven: https://central.sonatype.com/artifact/com.alphacephei/vosk-android/0.3.47
 
 This is an independent, unofficial project. It is not affiliated with or endorsed by OpenAI.
+
+Project maintainer: [cyberianin](https://github.com/cyberianin). See [LICENSE](LICENSE) for usage terms.
